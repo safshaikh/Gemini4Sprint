@@ -1,4 +1,4 @@
-# Tarang / ORCA — Marine Safety Assistant for Indian Coastal Fishers
+# TaRCA — Marine Safety Assistant for Indian Coastal Fishers
 
 ## 1. The Problem
 Indian coastal fishers frequently face hazardous sea conditions, high wave action, sudden squalls, and thunderstorms along the coast. Accessing timely, localized, and easily understandable marine safety assessments in their native languages (English, Hindi, and Marathi) can save lives. Tarang / ORCA provides an AI-powered marine safety assistant that queries real meteorological and marine forecast data, applies deterministic safety rules, and delivers clear safety verdicts.
